@@ -1,0 +1,11 @@
+# OS & editor files
+.DS_Store
+._*
+Thumbs.db
+
+# Local notes, scratch files & temporary captures
+local/
+notes/
+scratch/
+tmp/
+*.local.md
