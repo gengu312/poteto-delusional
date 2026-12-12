@@ -56,5 +56,5 @@ magpie library skill take-over poteto-delusional
 
 ## 来源与许可
 
-- 灵感来源：[Lauren Tan (`@poteto`) 2026-11-28 狂野提示词](https://x.com/poteto/status/2126754224843473374)、[2026-12-02 12 词与 `/reframe`](https://x.com/poteto/status/2128224903812006072)、[2026-12-03 文本清债审计](https://x.com/poteto/status/2128595523787431957)、[2026-12-07 7 层确定性清单](https://x.com/poteto/status/2130046873268334977)与 2026-12-04 *Latent Space* 访谈；官方插件包 [cursor/plugins/pstack](https://github.com/cursor/plugins/tree/main/pstack)；提示词改写参考 [DannyMac180/skills (`be-delusional`)](https://github.com/DannyMac180/skills)。
+- 灵感来源：[Lauren Tan (`@poteto`) 2026-11-19《Automate Anything with Grok Bot》](https://x.com/poteto/status/2123159537016533493)、[2026-11-28 狂野提示词](https://x.com/poteto/status/2126754224843473374)、[2026-12-02 12 词与 `/reframe`](https://x.com/poteto/status/2128224903812006072)、[2026-12-03 文本清债审计](https://x.com/poteto/status/2128595523787431957)、[2026-12-07 7 层确定性清单](https://x.com/poteto/status/2130046873268334977)、[2026-12-10 职能演进与底座 Harness](https://x.com/poteto/status/2130810986537885779)与 2026-12-04 *Latent Space* 访谈；官方插件包 [cursor/plugins/pstack](https://github.com/cursor/plugins/tree/main/pstack)；提示词改写参考 [DannyMac180/skills (`be-delusional`)](https://github.com/DannyMac180/skills)。
 - 本项目按 [MIT 许可证](LICENSE) 分发，重新分发技能目录时请保留许可证文件。

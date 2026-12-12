@@ -63,5 +63,5 @@ description: >
 - **7 层确定性阶梯与 24 条工程原则**：按需读取 `references/pstack-24-principles.md`；
 - **翻车模式与反偏见清单**：评估激进方案或文本清债前读取 `references/critiques-and-anti-patterns.md`；
 - **上游一手来源**：
-  - Lauren Tan（`@poteto`）：2026-11-28 狂野提示词（`status/2126754224843473374`）、2026-12-02 12 词与 `/reframe`（`status/2128224903812006072`）、2026-12-03 文本清债审计（`status/2128595523787431957`）、2026-12-07 7 层确定性清单（`status/2130046873268334977`）及 *Latent Space* 2026-12-04 访谈；
+  - Lauren Tan（`@poteto`）：2026-11-19 长文《Automate Anything with Grok Bot》（`status/2123159537016533493`）、2026-11-28 狂野提示词（`status/2126754224843473374`）、2026-12-02 12 词与 `/reframe`（`status/2128224903812006072`）、2026-12-03 文本清债审计（`status/2128595523787431957`）、2026-12-07 7 层确定性清单（`status/2130046873268334977`）、2026-12-10 职能演进与底座 Harness（`status/2130810986537885779`）及 *Latent Space* 2026-12-04 访谈；
   - `https://github.com/cursor/plugins/tree/main/pstack`（官方 `pstack` 插件包）与 `https://github.com/DannyMac180/skills`（`be-delusional` 改写参考）。
