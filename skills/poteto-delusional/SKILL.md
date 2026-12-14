@@ -48,7 +48,7 @@ description: >
 
 ### 模式 C（系统级规划，仅显式要求时）
 1. **第 0 步 · 复述对齐**：先用自己的话简短复述用户目标、隐含前提与验收标准，有歧义立刻澄清；
-2. 在模式 B 证据基础上补充：**大局护栏**（具体脱敏样例契约与外部依赖，不用“无缝对接”空话）、**上线解耦**（当前发版必修项 vs 独立实验项）、**红/黄/绿变更治理**（仅零业务依赖纯重复为绿灯）；若多方案在可行性或交互体验上纸面难定夺，建议经确认后先在隔离分支/沙箱跑最小可抛弃原型，以实跑数据与体验拍板后再定正式架构；
+2. 在模式 B 证据基础上补充：**大局护栏**（具体脱敏样例契约与外部依赖，不用“无缝对接”空话）、**上线解耦**（当前发版必修项 vs 独立实验项）、**红/黄/绿变更治理**（仅零业务依赖纯重复为绿灯）；若多方案在可行性或交互体验上纸面难定夺，建议经确认后在隔离分支/沙箱跑最小可抛弃原型（高不确定性时可并行 2–3 路竞优，按同一基准择优留 1 份并丢弃其余），以实跑数据与体验拍板后再定正式架构；
 3. **AI / Agent 产品四尺（仅当项目含 Agent 时）**：目标 vs 工序、常驻协同 vs 静态侧栏、信任阶梯（L0–L3）+ 引擎层 Anti-Job、反效率表演（验证学习/记忆是否真被消费，且人类确认范围可控、可撤销）。
 
 ### 模式 D（文本清债与硬化审计，只读优先）
@@ -63,5 +63,5 @@ description: >
 - **7 层确定性阶梯与 24 条工程原则**：按需读取 `references/pstack-24-principles.md`；
 - **翻车模式与反偏见清单**：评估激进方案或文本清债前读取 `references/critiques-and-anti-patterns.md`；
 - **上游一手来源**：
-  - Lauren Tan（`@poteto`）：2026-11-19 长文《Automate Anything with Grok Bot》（`status/2123159537016533493`）、2026-11-28 狂野提示词（`status/2126754224843473374`）、2026-12-02 12 词与 `/reframe`（`status/2128224903812006072`）、2026-12-03 文本清债审计（`status/2128595523787431957`）、2026-12-07 7 层确定性清单（`status/2130046873268334977`）、2026-12-10 职能演进与底座 Harness（`status/2130810986537885779`）及 *Latent Space* 2026-12-04 访谈；
-  - `https://github.com/cursor/plugins/tree/main/pstack`（官方 `pstack` 插件包）与 `https://github.com/DannyMac180/skills`（`be-delusional` 改写参考）。
+  - Lauren Tan（`@poteto`）：2026-11-19 长文《Automate Anything with Grok Bot》（`status/2123159537016533493`）、2026-11-28 狂野提示词（`status/2126754224843473374`）、2026-12-02 12 词与 `/reframe`（`status/2128224903812006072`）、2026-12-03 文本清债审计（`status/2128595523787431957`）、2026-12-07 7 层确定性清单（`status/2130046873268334977`）、2026-12-10 职能演进与底座 Harness（`status/2130810986537885779`）、2026-12-13 `rageprompt`（`status/2131783153215766591`）及 *Latent Space* 2026-12-04 访谈；
+  - 互补工程实践：`https://github.com/cursor/plugins/tree/main/pstack`（官方 `pstack`）、`https://github.com/DannyMac180/skills`（`be-delusional` 改写参考），以及 Martin Fowler（Guides×Sensors）、Dex Horthy（RPI 上下文隔离）与 Andrej Karpathy（Ratchet Loop）的确定性治理思路。
